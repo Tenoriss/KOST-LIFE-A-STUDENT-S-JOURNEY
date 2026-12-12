@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <meta name="theme-color" content="#1c1a18" />
+    <meta http-equiv="cache-control" content="no-store" />
+    <title>KOST LIFE — A Student's Journey</title>
+    <meta
+      name="description"
+      content="A cozy 3D life simulation about living in a boarding house, studying, working part-time and chasing big dreams in Nexora Town."
+    />
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="scene"></canvas>
+      <div id="ui-root" class="ui-root" aria-live="polite"></div>
+      <div id="loading" class="loading">
+        <div class="loading-card">
+          <div class="loading-mark">KL</div>
+          <h1>KOST LIFE</h1>
+          <p>Small Rooms. Big Dreams. Real Life.</p>
+          <div class="loading-bar"><span id="loading-fill"></span></div>
+          <p class="loading-note" id="loading-note">Warming up the lights…</p>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts?v=4"></script>
+    <div id="boot-guard" class="boot-guard" hidden>
+      <div class="boot-guard-card">
+        <p class="boot-guard-kicker">KOST LIFE</p>
+        <h2>The game did not start in this tab</h2>
+        <p>The 3D scene and its menus could not be initialised. Reload the page; if it happens again, open a fresh tab and try once more.</p>
+        <button type="button" id="boot-reload">Reload</button>
+      </div>
+    </div>
+    <script>
+      window.setTimeout(function () {
+        var started = document.querySelector('#hud-clock') || document.querySelector('.modal-backdrop');
+        if (!started) {
+          var guard = document.getElementById('boot-guard');
+          if (guard) guard.hidden = false;
+        }
+      }, 3500);
+      document.getElementById('boot-reload').addEventListener('click', function () { window.location.reload(); });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,98 @@
+[
+  {
+    "id": "welcome",
+    "title": "Welcome to the Kost",
+    "category": "main",
+    "summary": "You are new in Nexora Town. Settle into your room, find your phone, and get a proper meal before the day slips away.",
+    "objectives": [
+      { "id": "wake", "label": "Wake up in your bed", "flag": "bed_used" },
+      { "id": "inspect", "label": "Look around your bedroom", "flag": "room_inspected" },
+      { "id": "phone", "label": "Pick up your smartphone", "flag": "phone_picked" },
+      { "id": "leave", "label": "Step out into the corridor", "flag": "left_bedroom" },
+      { "id": "breakfast", "label": "Buy breakfast at a food stall", "flag": "breakfast_bought" }
+    ],
+    "rewardWallet": 5000,
+    "rewardXp": 50,
+    "hint": "Press E near the bed, desk and phone. Your phone is worth a look."
+  },
+  {
+    "id": "first_day",
+    "title": "First Day at Campus",
+    "category": "main",
+    "summary": "The campus gate is open. Say hello to a fellow student and find the computer laboratory.",
+    "objectives": [
+      { "id": "campus", "label": "Reach the campus gate", "flag": "campus_reached" },
+      { "id": "lab", "label": "Enter the computer laboratory", "flag": "lab_entered" },
+      { "id": "dimas", "label": "Talk to Dimas", "flag": "talked_dimas" }
+    ],
+    "rewardWallet": 12000,
+    "rewardXp": 120,
+    "hint": "The campus is north of the street. Dimas usually hangs around the courtyard."
+  },
+  {
+    "id": "study",
+    "title": "Assignment Due",
+    "category": "side",
+    "summary": "Your lecturer assigned a report. A focused study session in the bedroom will keep the deadline at bay.",
+    "objectives": [
+      { "id": "study", "label": "Study for 30 in-game minutes", "counter": "study_minutes", "target": 30 },
+      { "id": "laptop", "label": "Use the laptop for a coding session", "flag": "laptop_used" }
+    ],
+    "rewardWallet": 8000,
+    "rewardXp": 90,
+    "hint": "Open the laptop and choose 'Study'. Focus drains while working, so eat something first."
+  },
+  {
+    "id": "neighborly",
+    "title": "Neighbourly",
+    "category": "side",
+    "summary": "A small community is built one hello at a time. Introduce yourself around the neighborhood.",
+    "objectives": [
+      { "id": "owner", "label": "Talk to Ibu Sari", "flag": "talked_owner" },
+      { "id": "rina", "label": "Talk to Bu Rina", "flag": "talked_rina" },
+      { "id": "dimas2", "label": "Talk to Dimas", "flag": "talked_dimas" }
+    ],
+    "rewardWallet": 6000,
+    "rewardXp": 70,
+    "hint": "Ibu Sari is in the corridor. Bu Rina's warung is on the corner."
+  },
+  {
+    "id": "laundry",
+    "title": "Laundry Day",
+    "category": "side",
+    "summary": "Your favourite shirt has seen better days. The laundry service costs Rp8,000.",
+    "objectives": [
+      { "id": "laundry", "label": "Drop off a load of laundry", "flag": "laundry_done" }
+    ],
+    "rewardWallet": 0,
+    "rewardXp": 40,
+    "hint": "The laundry shop is across from the minimarket."
+  },
+  {
+    "id": "comfort",
+    "title": "A Warm Kitchen",
+    "category": "side",
+    "summary": "Learn the rhythms of the shared kitchen. Brew something warm and eat a proper meal.",
+    "objectives": [
+      { "id": "kitchen", "label": "Use the shared kitchen", "flag": "kitchen_used" },
+      { "id": "meals", "label": "Eat two meals", "counter": "meals_eaten", "target": 2 }
+    ],
+    "rewardWallet": 4000,
+    "rewardXp": 60,
+    "hint": "The kitchen is at the east end of the corridor."
+  },
+  {
+    "id": "daily",
+    "title": "Survive the Day",
+    "category": "daily",
+    "summary": "A gentle daily rhythm: eat, rest, and make it to the evening. Small habits keep the week together.",
+    "objectives": [
+      { "id": "eat", "label": "Eat something today", "counter": "meals_eaten", "target": 1, "scope": "day" },
+      { "id": "rest", "label": "Rest for 20 minutes", "counter": "rest_minutes", "target": 20, "scope": "day" },
+      { "id": "evening", "label": "Reach 6:00 PM", "flag": "reached_evening", "scope": "day" }
+    ],
+    "rewardWallet": 3000,
+    "rewardXp": 35,
+    "hint": "The day resets at midnight. Check the journal in the pause menu."
+  }
+]

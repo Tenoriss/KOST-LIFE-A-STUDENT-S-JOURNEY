@@ -1,0 +1,246 @@
+{
+  "vendors": {
+    "stall_rina": {
+      "name": "Bu Rina's Warung",
+      "subtitle": "Nasi goreng, bakso and the best coffee on the block",
+      "location": "Corner of the boarding house street",
+      "items": [
+        {
+          "id": "rice_egg",
+          "name": "Rice & Egg",
+          "price": 12000,
+          "hunger": 34,
+          "happiness": 10,
+          "focus": 4,
+          "category": "food",
+          "icon": "🍳",
+          "description": "Warm rice, fried egg and a little sambal. The classic breakfast."
+        },
+        {
+          "id": "noodles",
+          "name": "Instant Noodles",
+          "price": 5000,
+          "hunger": 20,
+          "happiness": 6,
+          "category": "food",
+          "icon": "🍜",
+          "description": "Quick, hot and endlessly reliable. Add an egg if you dare."
+        },
+        {
+          "id": "bakso",
+          "name": "Bakso Cup",
+          "price": 9000,
+          "hunger": 28,
+          "happiness": 8,
+          "category": "food",
+          "icon": "🥣",
+          "description": "Meatball soup with noodles in a takeaway cup."
+        },
+        {
+          "id": "coffee",
+          "name": "Kopi Tarik",
+          "price": 4000,
+          "hunger": 2,
+          "happiness": 12,
+          "focus": 14,
+          "category": "drinks",
+          "icon": "☕",
+          "description": "Pulled coffee, sweet and strong enough for a deadline night."
+        },
+        {
+          "id": "banana",
+          "name": "Banana",
+          "price": 3000,
+          "hunger": 12,
+          "happiness": 5,
+          "category": "food",
+          "icon": "🍌",
+          "description": "A ripe banana from the basket. Cheap and honest."
+        },
+        {
+          "id": "teh_ices",
+          "name": "Es Teh Manis",
+          "price": 3500,
+          "hunger": 1,
+          "happiness": 9,
+          "category": "drinks",
+          "icon": "🧊",
+          "description": "Sweet iced tea in a plastic bag. Dangerous but refreshing."
+        }
+      ]
+    },
+    "stall_warung": {
+      "name": "Warung Sejahtera",
+      "subtitle": "Near the campus gate",
+      "location": "Campus street",
+      "items": [
+        {
+          "id": "soto",
+          "name": "Soto Ayam",
+          "price": 14000,
+          "hunger": 36,
+          "happiness": 12,
+          "focus": 2,
+          "category": "food",
+          "icon": "🍲",
+          "description": "Chicken soup with rice and herbs. A proper meal before a lecture."
+        },
+        {
+          "id": "noodles_campus",
+          "name": "Mie Goreng",
+          "price": 7000,
+          "hunger": 24,
+          "happiness": 7,
+          "category": "food",
+          "icon": "🍝",
+          "description": "Fried noodles with a sprinkle of fried shallots."
+        },
+        {
+          "id": "coffee_campus",
+          "name": "Kopi O",
+          "price": 4500,
+          "hunger": 1,
+          "happiness": 10,
+          "focus": 12,
+          "category": "drinks",
+          "icon": "☕",
+          "description": "Black coffee, no sugar. For the library runs."
+        },
+        {
+          "id": "sate",
+          "name": "Sate 2 Pcs",
+          "price": 8000,
+          "hunger": 18,
+          "happiness": 11,
+          "category": "food",
+          "icon": "🍢",
+          "description": "Two skewers of chicken satay with peanut sauce."
+        }
+      ]
+    },
+    "minimarket": {
+      "name": "Minimarket Sejahtera",
+      "subtitle": "Snacks, sachets and emergency noodles",
+      "location": "Across from the boarding house",
+      "items": [
+        {
+          "id": "noodles_shop",
+          "name": "Instant Noodles (5 pack)",
+          "price": 22000,
+          "hunger": 20,
+          "happiness": 5,
+          "category": "food",
+          "icon": "🍜",
+          "description": "Five packs of fried noodles. Economical, if not exciting."
+        },
+        {
+          "id": "rice_pack",
+          "name": "Pack of Rice",
+          "price": 10000,
+          "hunger": 26,
+          "happiness": 4,
+          "category": "food",
+          "icon": "🍚",
+          "description": "Two servings of warm rice. Buy extra and cook at the kost."
+        },
+        {
+          "id": "eggs",
+          "name": "Three Eggs",
+          "price": 9000,
+          "hunger": 18,
+          "happiness": 4,
+          "category": "food",
+          "icon": "🥚",
+          "description": "Free-range-ish eggs from a nearby farm stall."
+        },
+        {
+          "id": "milk",
+          "name": "Milk Drink",
+          "price": 8000,
+          "hunger": 10,
+          "happiness": 8,
+          "category": "drinks",
+          "icon": "🥛",
+          "description": "Cold sweet milk. Surprisingly good for late-night coding."
+        },
+        {
+          "id": "coffee_sachet",
+          "name": "Coffee Sachets",
+          "price": 12000,
+          "hunger": 1,
+          "happiness": 8,
+          "focus": 16,
+          "category": "drinks",
+          "icon": "☕",
+          "description": "A box of instant coffee sachets for the shared kitchen."
+        },
+        {
+          "id": "bread",
+          "name": "Bread",
+          "price": 6000,
+          "hunger": 14,
+          "happiness": 6,
+          "category": "food",
+          "icon": "🍞",
+          "description": "A loaf from the bakery shelf. Toast it in the kitchen."
+        },
+        {
+          "id": "water",
+          "name": "Mineral Water",
+          "price": 5000,
+          "hunger": 2,
+          "happiness": 3,
+          "category": "drinks",
+          "icon": "💧",
+          "description": "Cold water. Basic, necessary, always welcome."
+        },
+        {
+          "id": "toothpaste",
+          "name": "Toothpaste",
+          "price": 18000,
+          "hunger": 0,
+          "category": "personal",
+          "icon": "🪥",
+          "description": "Mint toothpaste. Hygiene is a team effort."
+        },
+        {
+          "id": "soap",
+          "name": "Bar Soap",
+          "price": 7000,
+          "hunger": 0,
+          "category": "personal",
+          "icon": "🧼",
+          "description": "A bar of soap for the shared bathroom."
+        }
+      ]
+    },
+    "kitchen": {
+      "name": "Shared Kitchen",
+      "subtitle": "Free water, paid coffee",
+      "location": "End of the corridor",
+      "items": [
+        {
+          "id": "brew_coffee",
+          "name": "Brew Coffee",
+          "price": 0,
+          "hunger": 1,
+          "happiness": 6,
+          "focus": 10,
+          "category": "drinks",
+          "icon": "☕",
+          "description": "Free instant coffee from the kitchen shelf. Requires a sachet."
+        },
+        {
+          "id": "drink_water",
+          "name": "Drink Water",
+          "price": 0,
+          "hunger": 1,
+          "happiness": 2,
+          "category": "drinks",
+          "icon": "💧",
+          "description": "Free filtered water from the dispenser."
+        }
+      ]
+    }
+  }
+}

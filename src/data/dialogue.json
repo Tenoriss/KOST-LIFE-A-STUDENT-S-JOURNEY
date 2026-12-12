@@ -1,0 +1,72 @@
+{
+  "owner": {
+    "name": "Ibu Sari",
+    "role": "Boarding house owner",
+    "greeting": "Selamat pagi, {{player}}. Kopi atau teh? Costumnya minum sore, tapi pagi-pagi boleh sekalian.",
+    "topics": {
+      "greet": [
+        "Baru berasid? Kamar 3, ujung jalan. Jika butuh apa-apa, tinggil dulu ya, jangan repot-repot.",
+        "Musim hujan nanti. Besok kalau macet, jaga jangan sampai basah sepatu.",
+        "Paman saya dulu bilang 'kost itu sekolah kecil'. Sekarang saya paham maksudnya."
+      ],
+      "neighborhood": [
+        "Warung Bu Rina di pojok, paling enak selingkuhnya. Makanan sarat kalori tapi ramah.",
+        "Kedua kakinya kalau lewat sini, pasti beli kopi. Dia orangnya baik, jangan bilang lain.",
+        "Minimarket Sejahtera buka sampai tengah malam. Kalau telpon padahal, bisa ditukang."
+      ],
+      "advice": [
+        "Jangan lupa istirahat. Deadline tidak pernah minta izin.",
+        "Air panas gratis di dapur. Kupas muka dulu kalau nanti kelihatan capek.",
+        "Bagian terbaik dari kost: kamar kecil, tapi pintu kebuka untuk teman."
+      ],
+      "farewell": ["Hati-hati di jalan, ya. Lapak saya terbuka di semua jam."]
+    }
+  },
+  "dimas": {
+    "name": "Dimas",
+    "role": "Senior student",
+    "greeting": "Oh, kamu orangnya baru! Kamar 3 kan? Saya Dimas, di lantai ini paling panjang pemandangan.",
+    "topics": {
+      "greet": [
+        "Jangan khawatir, awal-awal terasa berat. Setelah dua minggu, barulah kita lihat.",
+        "Kamu kuliah teknik? Kalau begitu, lab komputer lantai dua, jam apa saja bisa masuk."
+      ],
+      "campus": [
+        "Gedung utama lantai tiga, jangan naik ke lantai empat. Orang-orang lantai empat itu misterius.",
+        "Pustaka ujung kampus, waktu buka 7 sampai 18. Ada kamar baca di bagian timur.",
+        "Lab komputer bisa dipakai bareng jika antrian padat. Cuma jangan salah nge-click, itu beban kerja teman."
+      ],
+      "advice": [
+        "Kalau tugas mulai nggak masuk, ambil yang kecil dulu. Semangatnya datang setelah mulai.",
+        "Laptop lama itu bukan penghalang. Yang penting punya sumber daya dan sabar.",
+        "Waktu luang, jalan-jalan ke kamar minum. Gratis dan bisa ngerjain janji.",
+        "Jangan pernah bilang 'besok aja'. Besok biasanya jadi besok juga."
+      ],
+      "farewell": ["Kalo butuh teman ngobrol, ketuk pintu ya. Kalau lagi deadline, saya nggak bisa bucin, tapi bisa denger."
+      ]
+    }
+  },
+  "rina": {
+    "name": "Bu Rina",
+    "role": "Warung owner",
+    "greeting": "Minta kopi atau nasi goreng? Jangan malu-malu, barngkali aja mau tambah egg.",
+    "topics": {
+      "greet": [
+        "Baru move-in? Ayo ikut nasi dulu. Murah, tapi enak.",
+        "Airnya panas, jangan bilang saya tidak pakai bikin air panas.",
+        "Warnanya agak merah, itu normal. Tapi kalau Anda minta, saya tambah kopi."
+      ],
+      "food": [
+        "Rice and egg Rp12 ribu, diawal saya tulis di buku ya.",
+        "Kalo lapar, nasi goreng dan egg lebih menenangkan. Tapi saya tidak membantah soto.",
+        "Simpan stok noodle di dapur kost. Kalau malam-malam, tinggal matikan air."
+      ],
+      "advice": [
+        "Jangan skip sarapan. Kerja pusing tapi perut kosong, akhir-akhir ini sering banget.",
+        "Membeli kopi juga menghargai orang. Kalau sempet, ambil satu untuk teman.",
+        "Bahasa gaul-lah yang pakai di sini. Kalau ingin jujur, itu juga bahasa yang bisa."
+      ],
+      "farewell": ["Kembalilah kalau lapar. Aku cuma sebentar ke kamar mandi."]
+    }
+  }
+}

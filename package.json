@@ -1,0 +1,23 @@
+{
+  "name": "kost-life-a-students-journey",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "KOST LIFE - a 3D student life simulation set in Nexora Town",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "server": "node src/server/server.mjs",
+    "logic-test": "node scripts/logic-test.mjs"
+  },
+  "dependencies": {
+    "qrcode": "^1.5.3",
+    "three": "^0.187.0",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.4",
+    "vite": "^5.4.10"
+  }
+}
